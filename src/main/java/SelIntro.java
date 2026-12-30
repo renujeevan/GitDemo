@@ -13,7 +13,7 @@ public class SelIntro {
         driver.manage().timeouts().implicitlyWait(java.time.Duration.ofSeconds(5));
         driver.findElement(By.ByXPath.xpath(("//div[contains(text(),'I agree to receive promotional and instructional e')]"))).click();
         driver.findElement(By.ByXPath.xpath("//span[normalize-space()='Send code']")).click();
-        
+        //test data for Git understanding
 
     }
 
