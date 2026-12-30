@@ -14,6 +14,7 @@ public class SelIntro {
         driver.findElement(By.ByXPath.xpath(("//div[contains(text(),'I agree to receive promotional and instructional e')]"))).click();
         driver.findElement(By.ByXPath.xpath("//span[normalize-space()='Send code']")).click();
         //test data for Git understanding
+        //test data 1 for Git understanding
 
     }
 
